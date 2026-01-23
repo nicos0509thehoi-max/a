@@ -1,3 +1,2 @@
-script_key = "%KEY%"
-
+--nothing to look here fuckass skid
 loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/5bb7167a7399547c60e1faffac2f72835f06ce77843967ece5a80f4b4d6aa992.lua"))()
